@@ -1,0 +1,6 @@
+{
+  "name": "Kanat İzi",
+  "description": "Seçtiğin şehrin üzerinde gerçek kuş türlerinin gözünden uç, tellere kon, kuş arkadaşlarına kanat salla, gizli jetonları topla ve radyo eşliğinde gökyüzünü keşfet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
